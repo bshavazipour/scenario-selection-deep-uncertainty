@@ -34,4 +34,6 @@ Both main and additional scripts were rerun using the pinned dependencies. All n
 
 ## Citation and permissions
 
-Please cite the associated manuscript when referring to this research. The repository makes the computational files publicly viewable. No explicit reuse license is specified here.
+Please cite the associated manuscript when referring to this research. The repository makes the computational files publicly viewable. 
+
+ Seiti, H., & Shavazipour, B. (2026). An Automated Approach for Decision-Relevant Scenario Selection under Deep Uncertainty. Available at SSRN 6628379.
